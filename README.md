@@ -24,11 +24,3 @@ Here are some ideas to get you started:
 - :computer: - specialised in `R` and `Python` for data science, machine learning and statistics. Object orientated knowledge in `C#` for Windows Forms design and databases. Former web developer in technologies `HTML`, `Javascript`, `PHP` and `CSS` (also know a little `Node.JS`, enough to be dangerous). I find learning new programming languages interesting, the same way polyglots do learning new spoken languages. ML and Deep Learning skillsets in `Computer Vision Classification`, `Object Detection`, `Semantic Segmentation` and `OCR`, supervised and unsupervised methods and natural language processing, currently working on pretraining and finetuning Transformer models. 
 - :bookmark_tabs: - blogger and website owner of [hutsons-hacks](https://hutsons-hacks.info/). 
 
-## Gitty statistics
-Here is a summary of the key Git statistics:
-<!--Themes: dark, radical, merko, gruvbox, tokyonight, onedark, cobalt, synthwave, highcontrast, dracula -->
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=StatsGary&show_icons=true&theme=cobalt&title_color='#FFFFFF')
-
-<!--[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&langs_count=8)](https://github.com/anuraghazra/github-readme-stats)-->
-<!--[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra&hide=javascript,html)](https://github.com/anuraghazra/github-readme-stats) -->
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=StatsGary&hide=html,javascript,jupyter%20notebook&theme=cobalt&title_color='#FFFFFF')](https://github.com/anuraghazra/github-readme-stats)
